@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Tushar Bisht 👋
+### BCA Student | Aspiring Software Developer
 
-<!--
-**TuxharBisht/TuxharBisht** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCA student interested in software development, programming, and modern technologies. Currently building my skills in web development and database management.
 
-Here are some ideas to get you started:
+- 🎓 Pursuing Bachelor of Computer Applications (BCA).
+- 💻 Learning JavaScript, SQL, and Web Development.
+- 🚀 Exploring frontend and backend technologies.
+- 🎯 Focused on building practical projects and improving my coding skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Programming Language:** JavaScript
+- **Frontend:** React.js, Angular
+- **Backend:** Node.js, Express.js
+- **Database Query Language:** SQL
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+- **Operating System:** Windows
+
+### 📚 Currently Learning
+- JavaScript
+- Data Structures and Algorithms
+- Backend Development
+- Full Stack Development
+
+### 🤝 Connect With Me
+- **GitHub:** [@Tuxharbisht](https://github.com/Tuxharbisht)
+- **Email:** [bishtt71@gmail.com](mailto:bishtt71@gmail.com)
+
+---
+
+*Learning, building, and improving every day.*
